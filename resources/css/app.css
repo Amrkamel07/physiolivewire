@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .custom-dark-card {
+        @apply bg-slate-950/70 backdrop-blur-xl;
+    }
+
+    .custom-input {
+        @apply bg-slate-950/80 border border-white/10 text-slate-100 placeholder:text-slate-500 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10;
+    }
+}
